@@ -5,17 +5,6 @@
 > *Not chasing frameworks. Chasing how systems actually work.*
 
 
-### Stack
-
-|                         |                                                        |
-| ----------------------- | ------------------------------------------------------ |
-| **Systems & Backend**   | Rust · Tokio · Axum · Tonic/gRPC · Go · Python         |
-| **Data & Infra**        | Kubernetes · Docker · PostgreSQL · Redis · Kafka       |
-| **AI / LLM**            | RAG · Rig · LangChain · LangGraph · Qdrant             |
-| **Blockchain**          | Ethereum · Solana · Anchor · Hyperledger Fabric        |
-
----
-
 ### Writing
 
 Long-form technical articles on [dev.to](https://dev.to/parikalp_bhardwaj_9e9d812) about Rust systems programming, async runtimes, and RAG infrastructure.
