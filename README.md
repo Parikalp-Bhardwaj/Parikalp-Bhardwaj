@@ -1,6 +1,6 @@
 ## Parikalp Bhardwaj
 
-**Backend & Systems Engineer** · **Rust & Go** · **Distributed Systems**
+**Backend & Systems Engineer** · **Rust & Go** · **Databases, Concurrency, AI & Security**
 
 > *Not chasing frameworks. Chasing how systems actually work.*
 
